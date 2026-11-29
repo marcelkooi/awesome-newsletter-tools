@@ -143,6 +143,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [Mailscribe Mailmaker](https://mailscribe.com/page/mailmaker) - AI-powered email marketing platform that allows to design email with built-in components
 - [MailUp](https://www.mailup.com/) - email marketing automation service
 - [Newsletrix](https://newsletrix.com/) - AI newsletter analytics dashboard for competitor intelligence. Subject-line scoring, SWOT, ESP detection, CTA analysis, send-time heatmaps, and AI recommendations.
+- [Poptin](https://www.poptin.com/) - email marketing and automation with website signup forms, popups, and audience segmentation
 - [Postcards](https://designmodo.com/postcards/) - intuitive email builder for teams and individuals
 - [Salesforce Pardot](https://www.pardot.com/) - marketing automation solution that easily integrates with Salesforce
 - [SendLoop](https://sendloop.com/) - email marketing automation service with a drag-n-drop email builder
