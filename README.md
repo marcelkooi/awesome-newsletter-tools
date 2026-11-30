@@ -50,6 +50,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 - [Campaign Cleaner](https://campaigncleaner.com/) - Tool for optimizing HTML email campaigns for better performance.
 - [Canny Pigeons](https://cannypigeons.com/) - DMARC monitoring platform with DNS drift alerts, IP threat intel and unlimited users. First domain is free - no credit card required.
+- [dmarc-rua-spf-cli](https://github.com/hanzili/dmarc-rua-spf-cli) - Zero-dependency MIT Node.js CLI for parsing DMARC RUA XML/GZ aggregate reports, auditing RFC 7208 SPF 10-lookup limits, and generating DMARC, MTA-STS, TLS-RPT, and BIMI DNS records.
 - [Email Campaign Preflight](https://github.com/Kndll33/email-campaign-preflight-demo) - Offline static HTML campaign QA for links, UTM coverage, image alt text, preheaders, and unsubscribe evidence, with JSON and Markdown reports; not a rendering or deliverability test.
 - [Email Spam Tester](https://email-spam-tester.com/) - Free, no-signup check of SPF, DKIM, DMARC and blocklists, plus the folder the message lands in at Gmail, Outlook, Yahoo and other providers.
 - [Email Subject Line Tester](https://alltoolsverse.com/tools/email-subject-line-tester/) - Browser-based subject line analyzer with length guidance, heuristic spam-trigger checks, and mobile and desktop inbox previews.
