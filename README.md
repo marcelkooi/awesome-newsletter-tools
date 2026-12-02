@@ -165,6 +165,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 #### Transactional (APIs)
 
+- [Elma](https://elma.sh/) - email API and SMTP relay for SaaS apps, with inbound webhooks and newsletters on the same list and domain
 - [Forward Email](https://forwardemail.net) - privacy-focused open-source email service with transactional email API, IMAP, SMTP, and encrypted SQLite storage
 - [MailerSend](https://www.mailersend.com/) - service for sending transactional and marketing emails with an easy to use template builder
 - [Mailgun](https://www.mailgun.com/) - email API service for sending, receiving, and tracking emails
