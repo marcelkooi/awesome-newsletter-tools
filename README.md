@@ -48,6 +48,9 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 ## Deliverability
 
+- [Broadcast Email Spam Checker](https://sendbroadcast.net/tools/free-email-spam-checker) - Free, no-signup spam score for a pasted email, checking the subject, copy and formatting against spam triggers.
+- [Broadcast Preview Text Generator](https://sendbroadcast.net/tools/free-preview-text-generator) - Free, no-signup tool to write preheader text and preview it with the subject in Gmail, Apple Mail, Outlook and Yahoo.
+- [Broadcast Subject Line Analyzer](https://sendbroadcast.net/tools/free-subject-line-analyzer) - Free, no-signup score for subject length, word choice, sentiment and spam triggers, with mobile and desktop previews.
 - [Campaign Cleaner](https://campaigncleaner.com/) - Tool for optimizing HTML email campaigns for better performance.
 - [Canny Pigeons](https://cannypigeons.com/) - DMARC monitoring platform with DNS drift alerts, IP threat intel and unlimited users. First domain is free - no credit card required.
 - [Email Campaign Preflight](https://github.com/Kndll33/email-campaign-preflight-demo) - Offline static HTML campaign QA for links, UTM coverage, image alt text, preheaders, and unsubscribe evidence, with JSON and Markdown reports; not a rendering or deliverability test.
