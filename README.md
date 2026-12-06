@@ -32,6 +32,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 ## AI Tools
 
 - [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - free, open-source skill for Claude, Codex and other AI agents covering newsletter flows, deliverability triage, copy editing, email design and ESP control via MCP, built on 908 sources
+- [Kling AI](https://kling.ai/) - AI image and video generation platform with open-source [agent skills](https://github.com/klingai-tech/skills) and remote OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`) for creating newsletter header illustrations, animated teasers, and social promo clips
 
 ## Communities
 
