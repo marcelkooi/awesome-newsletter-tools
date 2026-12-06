@@ -185,3 +185,4 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 - [Megahit](https://www.megahit.app/) - find sponsorship leads among your subscribers
 - [Paved](https://www.paved.com/publishers) - Paved Marketplace offers a way for advertisers to find you for sponsorships.
+- [RevenueGlow link checker](https://revenueglow.com/newsletter-affiliate-link-checker.html) - free check of one issue's affiliate links and sponsor labels: affiliate IDs, campaign tags and UK (ASA) and US (FTC) ad label guidance. No sign-up.
