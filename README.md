@@ -100,6 +100,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 #### Blog-first
 
+- [Galascribe](https://galascribe.com) - blog publishing software for a site you own, with a newsletter, RSS feeds and every post a Markdown file in your own GitHub repository
 - [Ghost](https://ghost.org/) - popular CMS for building blogs
 - [JustBlogged](https://justblogged.com/) - no-setup blogging platform with built-in SEO, start writing in 2 minutes
 - [Wordpress](https://wordpress.com/) - popular CMS for building sites and blogs
