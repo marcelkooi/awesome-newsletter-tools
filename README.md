@@ -139,6 +139,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [Keap](https://keap.com/) - service for CRM, sales, and marketing
 - [Mailchimp](https://mailchimp.com/) - all-in-one integrated marketing platform
 - [MailerLite](https://www.mailerlite.com/features/newsletter-editor) - email marketing platform with a drag and drop editor
+- [Mailglee](https://mailglee.com/) - email newsletter tool with a block editor in your brand, AI writing and double opt-in signup forms, billed only for the people subscribed today
 - [Mailjet](https://www.mailjet.com/) - platform for email and SMS marketing
 - [Mailscribe Mailmaker](https://mailscribe.com/page/mailmaker) - AI-powered email marketing platform that allows to design email with built-in components
 - [MailUp](https://www.mailup.com/) - email marketing automation service
