@@ -185,3 +185,4 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 - [Megahit](https://www.megahit.app/) - find sponsorship leads among your subscribers
 - [Paved](https://www.paved.com/publishers) - Paved Marketplace offers a way for advertisers to find you for sponsorships.
+- [Sponsorly](https://sponsorly.acebiomedlabs.com/) - Sponsorship rate calculator: price a newsletter, YouTube or social placement from your audience and CPM, then share a rate card. Free, no sign-up.
