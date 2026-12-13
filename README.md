@@ -57,6 +57,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [GMass](https://www.gmass.co/) - platform used to increase open rates and send bulk emails
 - [Heybounce](https://www.heybounce.io) - Email verification service that checks if an email exists to reduce bounce rates.
 - [Inboxproof](https://inboxproof-phi.vercel.app/) - Free, no-signup email deliverability audit: SPF, DKIM, DMARC, TLS and IP reputation in ~30s, with a spam-risk score.
+- [List-Unsubscribe Checker](https://www.clearmyinbox.ai/tools/list-unsubscribe-checker) - Free, no-signup check of a pasted email's headers for RFC 8058 one-click unsubscribe, https and mailto targets, and DKIM presence. Runs in the browser.
 - [ReviewMyDNS](https://reviewmydns.com/) - Plain-English DNS and email deliverability checker (SPF, DKIM, DMARC).
 - [Scrupp](https://scrupp.com/) - SMTP-verified email enrichment pulled from LinkedIn/Sales Navigator profiles, useful for building clean B2B newsletter subscriber lists with low bounce rates.
 
@@ -83,6 +84,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 ## Inbox Management
 
+- [ClearMyInbox](https://www.clearmyinbox.ai/) - bulk unsubscribe for Gmail, Outlook, Yahoo and IMAP inboxes, then re-checks that each sender actually stopped
 - [Inspiratio](https://inspirat.io/) - a simple, focused reading app for your newsletters
 - [Kill the newsletter](https://www.kill-the-newsletter.com/) - create an RSS feed from newsletter subscriptions
 - [MailMop](https://mailmop.com/) - rank Gmail senders by volume and bulk delete or unsubscribe from them
