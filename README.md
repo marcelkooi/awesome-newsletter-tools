@@ -48,6 +48,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 ## Deliverability
 
+- [B2B Email Deliverability & Gateway Workflows](https://github.com/yannabadie/apify-b2b-deliverability-geo-workflows) - MIT-licensed n8n, Make.com, MCP, and Python CLI workflows for bulk email verification, SPF/DMARC/DKIM auditing, and anti-spam gateway detection (Mailinblack, Proofpoint, Mimecast).
 - [Campaign Cleaner](https://campaigncleaner.com/) - Tool for optimizing HTML email campaigns for better performance.
 - [Canny Pigeons](https://cannypigeons.com/) - DMARC monitoring platform with DNS drift alerts, IP threat intel and unlimited users. First domain is free - no credit card required.
 - [Email Campaign Preflight](https://github.com/Kndll33/email-campaign-preflight-demo) - Offline static HTML campaign QA for links, UTM coverage, image alt text, preheaders, and unsubscribe evidence, with JSON and Markdown reports; not a rendering or deliverability test.
