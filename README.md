@@ -32,6 +32,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 ## AI Tools
 
 - [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - free, open-source skill for Claude, Codex and other AI agents covering newsletter flows, deliverability triage, copy editing, email design and ESP control via MCP, built on 908 sources
+- [MailBillChart MCP](https://github.com/usoftglobal/mailbillchart-mcp) - open-source MIT CLI and MCP server comparing subscriber-bracket costs across 12 newsletter ESPs, Substack 10% vs. Beehiiv/Kit monetization break-even, and 6 transactional email APIs (SES, Resend, Postmark, SendGrid, Mailgun, Brevo)
 
 ## Communities
 
