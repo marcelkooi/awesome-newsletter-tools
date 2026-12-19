@@ -59,6 +59,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [Inboxproof](https://inboxproof-phi.vercel.app/) - Free, no-signup email deliverability audit: SPF, DKIM, DMARC, TLS and IP reputation in ~30s, with a spam-risk score.
 - [ReviewMyDNS](https://reviewmydns.com/) - Plain-English DNS and email deliverability checker (SPF, DKIM, DMARC).
 - [Scrupp](https://scrupp.com/) - SMTP-verified email enrichment pulled from LinkedIn/Sales Navigator profiles, useful for building clean B2B newsletter subscriber lists with low bounce rates.
+- [SPF Lookup Counter](https://qordjr2037-ctrl.github.io/b2b-free-tools/spf-dkim-dmarc-checker/?utm_source=awesome-newsletter-tools) - Free, no-signup browser, CLI and MCP tool that counts nested SPF DNS lookups against the RFC 7208 10-lookup limit and checks DMARC and DKIM selectors.
 
 ## Discoverability
 
