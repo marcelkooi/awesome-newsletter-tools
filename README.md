@@ -115,6 +115,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [Goodbits](https://goodbits.io/) - email newsletter builder that turns your saved bookmarks, social feeds, or Slack channel into curated article in minutes
 - [Iteretta](https://iteretta.com/) - Email newsletter service with a focus on simplicity
 - [Osmosys](https://yellowbrim.com/osmosys) - Seamlessly convert and send content from your website using email
+- [Prosper Social](https://prosper-social.com/) - European creator platform to publish newsletters, articles and podcasts, with paid subscriptions, single-issue sales and tips
 - [Substack](https://substack.com/) - email newsletter platform designed for small publishers hoping to turn their subscribers into paying customers
 - [TinyLetter](https://tinyletter.com/) - free newsletter service with a focus on privacy
 - [Unalike](https://unalike.net/) - Collaborative newsletter publishing for writers and storytellers
