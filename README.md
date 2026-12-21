@@ -59,6 +59,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [Inboxproof](https://inboxproof-phi.vercel.app/) - Free, no-signup email deliverability audit: SPF, DKIM, DMARC, TLS and IP reputation in ~30s, with a spam-risk score.
 - [ReviewMyDNS](https://reviewmydns.com/) - Plain-English DNS and email deliverability checker (SPF, DKIM, DMARC).
 - [Scrupp](https://scrupp.com/) - SMTP-verified email enrichment pulled from LinkedIn/Sales Navigator profiles, useful for building clean B2B newsletter subscriber lists with low bounce rates.
+- [Sending Limits](https://sendinglimits.com/compare/email/) - Free reference of daily and monthly sending limits of email platforms used for newsletters (Mailchimp, Brevo, Mailjet, Resend, Amazon SES and others), each with a link to and a quote from the provider's own page.
 
 ## Discoverability
 
