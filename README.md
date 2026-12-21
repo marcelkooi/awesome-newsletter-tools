@@ -183,5 +183,6 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 ## Sponsorships
 
+- [B2B Influencers](https://b2binfluencer.marketing/newsletters/) - Find newsletters by topic and see which brands sponsored their past issues.
 - [Megahit](https://www.megahit.app/) - find sponsorship leads among your subscribers
 - [Paved](https://www.paved.com/publishers) - Paved Marketplace offers a way for advertisers to find you for sponsorships.
