@@ -32,6 +32,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 ## AI Tools
 
 - [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - free, open-source skill for Claude, Codex and other AI agents covering newsletter flows, deliverability triage, copy editing, email design and ESP control via MCP, built on 908 sources
+- [Firecrawl](https://firecrawl.dev) - Live web Search and Scrape into clean Markdown or structured data for newsletter research, paired with podcast transcript and news data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/podcasts).
 
 ## Communities
 
