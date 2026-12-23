@@ -50,6 +50,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 - [Campaign Cleaner](https://campaigncleaner.com/) - Tool for optimizing HTML email campaigns for better performance.
 - [Canny Pigeons](https://cannypigeons.com/) - DMARC monitoring platform with DNS drift alerts, IP threat intel and unlimited users. First domain is free - no credit card required.
+- [DMARC-Check](https://dmarc.moersbergerit.de/) - Free, no-signup browser inspector for DMARC, SPF, DKIM and BIMI DNS records with plain-language policy checks.
 - [Email Campaign Preflight](https://github.com/Kndll33/email-campaign-preflight-demo) - Offline static HTML campaign QA for links, UTM coverage, image alt text, preheaders, and unsubscribe evidence, with JSON and Markdown reports; not a rendering or deliverability test.
 - [Email Spam Tester](https://email-spam-tester.com/) - Free, no-signup check of SPF, DKIM, DMARC and blocklists, plus the folder the message lands in at Gmail, Outlook, Yahoo and other providers.
 - [Email Subject Line Tester](https://alltoolsverse.com/tools/email-subject-line-tester/) - Browser-based subject line analyzer with length guidance, heuristic spam-trigger checks, and mobile and desktop inbox previews.
@@ -57,6 +58,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [GMass](https://www.gmass.co/) - platform used to increase open rates and send bulk emails
 - [Heybounce](https://www.heybounce.io) - Email verification service that checks if an email exists to reduce bounce rates.
 - [Inboxproof](https://inboxproof-phi.vercel.app/) - Free, no-signup email deliverability audit: SPF, DKIM, DMARC, TLS and IP reputation in ~30s, with a spam-risk score.
+- [Mailcheck](https://mailcheck.moersbergerit.de/en/) - Free disposable email and alias domain verification tool and keyless JSON API (95,000+ updated domains) to keep newsletter signups clean.
 - [ReviewMyDNS](https://reviewmydns.com/) - Plain-English DNS and email deliverability checker (SPF, DKIM, DMARC).
 - [Scrupp](https://scrupp.com/) - SMTP-verified email enrichment pulled from LinkedIn/Sales Navigator profiles, useful for building clean B2B newsletter subscriber lists with low bounce rates.
 
