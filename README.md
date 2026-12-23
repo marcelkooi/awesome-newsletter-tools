@@ -31,7 +31,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 ## AI Tools
 
-- [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - free, open-source skill for Claude, Codex and other AI agents covering newsletter flows, deliverability triage, copy editing, email design and ESP control via MCP, built on 908 sources
+- [Cotton for Email Marketers](https://www.heycotton.app/for/email-marketers) - Chrome extension that drafts newsletters in Google Docs, makes pictures at size, builds sign-up forms and answers reader replies; your email platform does the sending, and it never sends, posts, pays or deletes on its own - [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - free, open-source skill for Claude, Codex and other AI agents covering newsletter flows, deliverability triage, copy editing, email design and ESP control via MCP, built on 908 sources
 
 ## Communities
 
