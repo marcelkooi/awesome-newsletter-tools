@@ -174,6 +174,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 ## Referral Programs
 
 - [Ambassador](https://www.getambassador.com/) - referral program software
+- [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc) - searchable directory of 6,500+ verified affiliate programs with recurring commission benchmarks and a newsletter stack builder
 - [beehiiv Boosts](https://www.beehiiv.com/features/boosts) - recommendations service for newsletters on Beehiiv
 - [Firewards](https://www.firewards.com/) - referral service specific to email newsletters
 - [Gather](https://hq.gathercustomers.com/) - email marketing referral program software
