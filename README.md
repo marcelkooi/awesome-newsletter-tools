@@ -165,6 +165,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 #### Transactional (APIs)
 
+- [BulkMail](https://bulkmail.dev/) - email API for sending transactional email from your own domain, with DKIM signing, delivery logs and webhooks
 - [Forward Email](https://forwardemail.net) - privacy-focused open-source email service with transactional email API, IMAP, SMTP, and encrypted SQLite storage
 - [MailerSend](https://www.mailersend.com/) - service for sending transactional and marketing emails with an easy to use template builder
 - [Mailgun](https://www.mailgun.com/) - email API service for sending, receiving, and tracking emails
