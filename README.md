@@ -136,6 +136,7 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 - [Fill Marketing](https://fillmarketing.com/) - one stop software that provides email marketing, surveys, automation for engaging your audience
 - [GetResponse](https://www.getresponse.com/) - email marketing platform with campaigns, online surveys, and follow-up autoresponders
 - [HubSpot](https://www.hubspot.com/products/marketing/email) - marketing, sales, and service software
+- [Jounce](https://jounce.com/) - Email marketing from a sentence. Unlimited contacts.
 - [Keap](https://keap.com/) - service for CRM, sales, and marketing
 - [Mailchimp](https://mailchimp.com/) - all-in-one integrated marketing platform
 - [MailerLite](https://www.mailerlite.com/features/newsletter-editor) - email marketing platform with a drag and drop editor
