@@ -185,3 +185,4 @@ A collection of awesome email newsletter tools, platforms, media, and software.
 
 - [Megahit](https://www.megahit.app/) - find sponsorship leads among your subscribers
 - [Paved](https://www.paved.com/publishers) - Paved Marketplace offers a way for advertisers to find you for sponsorships.
+- [SponsorRadar](https://www.sponsorradar.io) - Podcast and newsletter sponsorship directory with 5,000+ indexed shows, repeat sponsor renewal tracking, and 0%-commission direct booking.
